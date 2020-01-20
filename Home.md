@@ -8,6 +8,8 @@
 
                       iv)Inheritance in pom.xml - Difference between Parent and child pom.xml
 
+                       v)Resolving Dependency issues
+
 **Plugin:**
       
       -Customizing the Maven build -I/p and O/p files,format can be customized using these plugin.
@@ -44,3 +46,19 @@ https://stackoverflow.com/questions/17164896/how-to-create-war-file-using-maven
 
 Reference:
 https://stackoverflow.com/questions/14488509/maven-how-to-rename-the-war-file-for-the-project/14488676
+
+**Resolving Dependency issues:**
+
+There are 2 ways in which the dependencies can be resolved, They are
+
+            i)mvn dependency:tree
+
+            ii)Verbose
+
+  Method 1:
+         if we use mvn dependency:tree, we will know all the sub jars which are present in the parent jar. So if same  child jar is present in multiple parent jars with different version numbers, then its gonna create confusion to the project.It can resolved by adding exclusion.
+
+  Method 2:
+          if we are using mvn project, then we can see what classes are loaded from the application using 
+
+https://stackoverflow.com/questions/59575142/incompatible-class-change-error-org-eclipse-jetty-annotations-annotationparser/59714777#59714777            
