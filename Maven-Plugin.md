@@ -1,7 +1,18 @@
-Maven doesn’t know how to compile the code or even to make a JAR file. All work of Maven is delegated to using plugins.
+Maven Plugin:
+
+1. Maven doesn’t know how to compile the code or even to make a JAR file.
+ 
+2. All work of Maven is delegated to using plugins.
+
+3. Maven Plugin is a collection of goals. i.e A single plugin can have more than 1 goal.
+
+Ex:archetype:install //archetype-plugin,install-goal
 
 
-The following are the different phases of plugin
+
+The following are the example of how plugin
+
+**pluginName:goal** Ex:surefire:test //surefire is the plugin,test is a goal
 
  
 
