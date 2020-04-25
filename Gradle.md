@@ -31,7 +31,10 @@
 
 **Gradle Java Plugin**:<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-apply plugin: 'java' // It's used to mark the project as Java Project and its mandatory
+|Plugin|Usage|
+|------|-----|
+|apply plugin: 'java'|Mark the project as Java Project -Mandatory plugin|
+|apply plugin: 'project-report'|To View the Dependency Tree in Html format, run "gradle htmlDependencyReport"|
 
 **Tasks associated with Java Plugin:**<br>
 
@@ -72,9 +75,27 @@ ii)All java syntax can be directly used in Groovy Script.Also Groovy Script prov
 |Java|Groovy|
 |---|---|
 |System.out.println("Hello World")|println "Hello World" |
-|class MyClass{<br>&nbsp;&nbsp;void doSomething()<br>}|class MyClass {<br>&nbsp;void doSomething(Closure closure){<br>&nbsp;&nbsp;&nbsp;&nbsp;closure.call()<br>&nbsp;&nbsp;}<br>}<br> obj=new MyClass()<br> obj.doSomething(){<br>&nbsp;&nbsp;&nbsp;&nbsp; println new Date()<br>}<br>|
+|class MyClass{<br>&nbsp;&nbsp;public void doSomething(Consumer<Date> p){<br>&nbsp;&nbsp;}<br>&nbsp;&nbsp;public static void main(String []args){<br>&nbsp;&nbsp;&nbsp;&nbsp;MyClass obj=new MyClass();<br>&nbsp;&nbsp;&nbsp;&nbsp;Consumer<Date> dateConsumer=p->System.out.println(p);//Passing Function from outside<br>&nbsp;&nbsp;&nbsp;&nbsp;obj.doSomething(dateConsumer);<br>&nbsp;&nbsp;&nbsp;dateConsumer.accept(new Date());<br>&nbsp;&nbsp;}<br>}|class MyClass {<br>&nbsp;void doSomething(Closure closure){<br>&nbsp;&nbsp;&nbsp;&nbsp;closure.call()<br>&nbsp;&nbsp;}<br>}<br> obj=new MyClass()<br> obj.doSomething(){<br>&nbsp;&nbsp;&nbsp;&nbsp; println new Date()<br>}<br>|
 
  
+**Groovy POM:(Project Object Model)**<br>
+**Actions:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Actions are **functions** performed by Gradle <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Actions has 1-1 relationship with Tasks,each task will perform only 1 Action<br> 
+**Task:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Task is a collection of **Actions**<br>
+**Project:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;i)Project is a collection of **Tasks** Ex:Compiler,Create Jar File<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ii)Project Object has One-to-One relationship with build.gradle<br>
+&nbsp;&nbsp;&nbsp;&nbsp;iii)Project object is assigned to a **"project"** reference variable<br>
 
 
+|Command|Usage|Maven Equivalent|
+|-------|-----|----------------|
+|gradle properties|To list all the properties||
+|gradle tasks|To list the tasks available in the project||
+|gradle projects|To view the list of projects||
+|gradle dependencies|To View the dependencies for the project|mvn dependency:tree|
+|gradle dependencies --configuration |To view the dependencies of a particular scope.<br>**Ex:** gradle dependencies --configuration compile||
+|gradle htmlDependencyReport|To view the Dependency Tree in Html format<br>Add the 'project-report' plugin|
   
