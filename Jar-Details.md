@@ -1,0 +1,21 @@
+**Jar Usage:**<br>
+
+|Jar  Name|Jar Usage|Notes|
+|---------|----------|---|
+|[slf4j-api](https://mvnrepository.com/artifact/org.slf4j/slf4j-api)|Mandatory Logging jar Requirement for Spring|Either slf4j or common-logging.jar among which slf4j is easy to use|
+|[spring-beans](https://mvnrepository.com/artifact/org.springframework/spring-beans)|Loading beans defined in context.xml||
+|[spring-context](https://mvnrepository.com/artifact/org.springframework/spring-context)|Its required for defining Application Context||
+|[spring-core](https://mvnrepository.com/artifact/org.springframework/spring-core)|Its used for main Spring functionalities||
+|[spring-orm](https://mvnrepository.com/artifact/org.springframework/spring-orm)|Hibernate Template or Jdbc template support||
+|[lombok]()|For removing Constructors,getters and Setters||
+
+**Plugin Usage:**<br>
+
+|Plugin Name|Plugin Usage||
+|-----------|------------|-----|
+|spring-boot-maven-plugin|For Packaging Executable jar||
+|maven-enforcer-plugin|For Banned Dependencies check||
+|jacoco-maven-plugin|For TestCoverage Report||
+|maven-release-plugin|Releasing build after tagging||
+|maven-javadoc-plugin|Releasing javadoc plugin||
+||||
