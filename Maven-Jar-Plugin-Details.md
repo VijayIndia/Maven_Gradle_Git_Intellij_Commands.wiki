@@ -11,6 +11,10 @@
 
 **Plugin Usage:**<br>
 
+Maven doesn’t know how to compile the code or even to make a JAR file.<br>
+All work of Maven is delegated to using plugins.<br>
+Maven Plugin is a collection of goals. i.e A single plugin can have more than 1 goal.<br>
+
 |Plugin Name|Plugin Usage||
 |-----------|------------|-----|
 |spring-boot-maven-plugin|For Packaging Executable jar||
@@ -18,4 +22,4 @@
 |jacoco-maven-plugin|For TestCoverage Report||
 |maven-release-plugin|Releasing build after tagging||
 |maven-javadoc-plugin|Releasing javadoc plugin||
-||||
+|maven-compiler-plugin|Its necessary to use this plugin as to overwrite default Java compiler source and target versions 1.5 ||
