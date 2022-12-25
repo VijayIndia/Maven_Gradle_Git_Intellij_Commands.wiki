@@ -9,7 +9,7 @@
 |[spring-orm](https://mvnrepository.com/artifact/org.springframework/spring-orm)|Hibernate Template or Jdbc template support||
 |[lombok]()|For removing Constructors,getters and Setters||
 
-**Plugin Usage:**<br>
+**Maven Build Plugin Usage:**<br>
 
 Maven doesn’t know how to compile the code or even to make a JAR file.<br>
 All work of Maven is delegated to using plugins.<br>
@@ -23,3 +23,13 @@ Maven Plugin is a collection of goals. i.e A single plugin can have more than 1 
 |maven-release-plugin|Releasing build after tagging||
 |maven-javadoc-plugin|Releasing javadoc plugin||
 |maven-compiler-plugin|Its necessary to use this plugin as to overwrite default Java compiler source and target versions 1.5 ||
+
+**Maven Commands :**
+
+|Running Command|Action|
+|-----|-|
+|Clean|Deletes the Existing Target folder |
+|Compile|Compiles the Maven Project |
+|test|Test the Existing build|
+|install|Moves the war/jar file to .m2 directory|
+
