@@ -32,4 +32,9 @@ Maven Plugin is a collection of goals. i.e A single plugin can have more than 1 
 |Compile|Compiles the Maven Project |
 |test|Test the Existing build|
 |install|Moves the war/jar file to .m2 directory|
+|release:prepare|Releasing the Jar/war , renaming the version without snapshot version|
+|release:perform|Uploading the Jar/War to Nexus|
+
+**Maven Release flow:**<br>
+![Mvn_Release](https://user-images.githubusercontent.com/15185122/209479794-c1d4fc8c-c67e-4461-b4a9-92a5493e6d0f.jpeg)
 
