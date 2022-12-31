@@ -9,3 +9,4 @@
 |Avoid duplicates in Splunk|dedup field1|
 |Showing Graph TimeChart with time(x-axis) and count(y-axis) for every 1 min|timechart span=1m count by field|
 |Renaming a fieldName|rename count(field) as field1|
+|Searching a particular string , but want to filter some results|"searchString" NOT "excludeSearchString1" NOT "excludeSearchString2" |
