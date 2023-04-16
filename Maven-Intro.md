@@ -64,5 +64,5 @@ There are 2 ways in which the dependencies can be resolved, They are
 https://stackoverflow.com/questions/59575142/incompatible-class-change-error-org-eclipse-jetty-annotations-annotationparser/59714777#59714777 
  
 
-Multi-Module Project:<br>
+**Multi-Module Project:**<br>
  &emsp;&emsp;In a multi-module project,Don't try to run individual projects first,Try to run the parent pom.xml first<br>             
