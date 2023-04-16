@@ -61,4 +61,8 @@ There are 2 ways in which the dependencies can be resolved, They are
   Method 2:
           if we are using mvn project, then we can see what classes are loaded from the application using 
 
-https://stackoverflow.com/questions/59575142/incompatible-class-change-error-org-eclipse-jetty-annotations-annotationparser/59714777#59714777            
+https://stackoverflow.com/questions/59575142/incompatible-class-change-error-org-eclipse-jetty-annotations-annotationparser/59714777#59714777 
+ 
+
+Multi-Module Project:<br>
+ &emsp;&emsp;In a multi-module project,Don't try to run individual projects first,Try to run the parent pom.xml first<br>             
