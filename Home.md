@@ -1,4 +1,4 @@
-There are 3 different types of repositories<br>
+There are 3 different types of Build platforms<br>
 
 &emsp;&emsp;&emsp;&emsp;i)Gradle<br>
 &emsp;&emsp;&emsp;&emsp;ii)Maven<br>
